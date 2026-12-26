@@ -147,6 +147,7 @@
     "bannerEn": "MEN ONLY",
     "bannerHe": "גברים בלבד",
     "ctaPrimary": "Start Training",
+    "noSessions": "No training on this day for now",
     "kidsPill": "KIDS",
     "ageTag": "14+",
     "days": {
@@ -213,7 +214,7 @@
     "kicker": "Get In Touch",
     "headingTop": "READY TO",
     "headingEmphasis": "FIGHT?",
-    "body": "Your first session is free. Come see the gym, meet the team, and find out what Team Gershon is all about.",
+    "body": "Come see the gym, meet the team, and find out what Team Gershon is all about.",
     "methods": {
       "locationLabel": "Location",
       "phoneLabel": "Phone",

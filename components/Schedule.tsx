@@ -23,7 +23,6 @@ const SCHEDULE_DAYS: readonly ScheduleDay[] = [
     key: "sunday",
     sport: "muayThai",
     sessions: [
-      { time: "17:00–18:00", kind: "kids" },
       { time: "18:00–19:00", kind: "basic" },
       { time: "19:00–20:10", kind: "advanced" },
       { time: "20:10–21:10", kind: "sparring" },
@@ -32,10 +31,7 @@ const SCHEDULE_DAYS: readonly ScheduleDay[] = [
   {
     key: "monday",
     sport: "boxing",
-    sessions: [
-      { time: "18:00–19:00", kind: "basic" },
-      { time: "19:00–20:00", kind: "advanced" },
-    ],
+    sessions: [],
   },
   {
     key: "tuesday",
@@ -48,10 +44,7 @@ const SCHEDULE_DAYS: readonly ScheduleDay[] = [
   {
     key: "wednesday",
     sport: "boxing",
-    sessions: [
-      { time: "18:00–19:00", kind: "basic" },
-      { time: "19:00–20:00", kind: "advanced" },
-    ],
+    sessions: [],
   },
   {
     key: "thursday",
@@ -156,9 +149,15 @@ export default function Schedule({
               {dict.days[d.key]}
             </div>
 
-            <div className="mb-5">
-              <SportTag kind={d.sport}>{dict.sports[d.sport]}</SportTag>
-            </div>
+            {d.sessions.length > 0 ? (
+              <div className="mb-5">
+                <SportTag kind={d.sport}>{dict.sports[d.sport]}</SportTag>
+              </div>
+            ) : (
+              <p className="my-auto text-[0.95rem] text-muted">
+                {dict.noSessions}
+              </p>
+            )}
 
             <ul className="list-none space-y-2 mt-auto">
               {d.sessions.map((s) => {

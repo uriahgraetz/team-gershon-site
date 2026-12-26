@@ -15,7 +15,6 @@ const PROGRAM_CARDS: readonly ProgramCard[] = [
   { key: "performance", icon: "⚡", popular: true },
   { key: "proAthlete",  icon: "💪" },
   { key: "fightCamp",   icon: "🔥" },
-  { key: "youngLions",  icon: "🦁" },
 ];
 
 export default function Programs({

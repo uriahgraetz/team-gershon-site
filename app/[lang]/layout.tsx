@@ -41,7 +41,7 @@ const heebo = Heebo({
 export const metadata: Metadata = {
   title: "Team Gershon | Muay Thai & Boxing",
   description:
-    "Elite Muay Thai and boxing training in Jerusalem. World-class coaches, all levels welcome. Your first session is free.",
+    "Elite Muay Thai and boxing training in Jerusalem. World-class coaches, all levels welcome.",
 };
 
 const LOCALES = ["he", "en"] as const;
